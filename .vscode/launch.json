@@ -1,0 +1,56 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "fonct",
+            "request": "launch",
+            "mainClass": "fonct",
+            "projectName": "java1_824f8a97"
+        },
+        {
+            "type": "java",
+            "name": "NESTED_loop",
+            "request": "launch",
+            "mainClass": "NESTED_loop",
+            "projectName": "java1_824f8a97"
+        },
+        {
+            "type": "java",
+            "name": "RE",
+            "request": "launch",
+            "mainClass": "RE",
+            "projectName": "java1_824f8a97"
+        },
+        {
+            "type": "java",
+            "name": "d",
+            "request": "launch",
+            "mainClass": "d",
+            "projectName": "java1_824f8a97"
+        },
+        {
+            "name": "Launch Chrome",
+            "request": "launch",
+            "type": "chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "name": "Attach to Chrome",
+            "port": 9222,
+            "request": "attach",
+            "type": "chrome",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
